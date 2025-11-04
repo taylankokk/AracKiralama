@@ -1,7 +1,7 @@
  Araç Kiralama Sistemi
 
 Amacı
-Bu proje, nesne tabanlı programlama (OOP) ilkelerini kullanarak bir ""araç kiralama sisteminin" temel yapısını modellemeyi amaçlar.  
+Bu proje, nesne tabanlı programlama (OOP) ilkelerini kullanarak bir "araç kiralama sisteminin" temel yapısını modellemeyi amaçlar.  
 Farklı araç türleri (otomobil, motosiklet) ve müşteri bilgileriyle kiralama-iade işlemleri yapılabilir.
 
 ---
