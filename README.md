@@ -95,7 +95,7 @@ servis.AraclariListele();
 [1] Mercedes BEnz - Günlük: 3000 TL - Durum: Müsait
 [2] Yamaha MT-07 - Günlük: 700 TL - Durum: Müsait
 
-Araç başarıyla kiralandı. Toplam ücret: 3600 TL
+Araç başarıyla kiralandı. Toplam ücret: 9000 TL
 
 === Araç Listesi ===
 [1] Mercedes BEnz - Günlük: 3000 TL - Durum: Kirada
