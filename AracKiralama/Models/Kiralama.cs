@@ -30,7 +30,7 @@ namespace AracKiralama.Models
             Musteri.BilgiGoster();
             Arac.BilgiGoster();
             Console.WriteLine($"Başlangıç: {BaslangicTarihi:yyyy-MM-dd} | Bitiş: {BitisTarihi:yyyy-MM-dd}");
-            Console.WriteLine($"Toplam Ücret: {KiralamaUcretiHesapla():₺}");
+            Console.WriteLine($"Toplam Ücret: {KiralamaUcretiHesapla()}"+"TL");
         }
     }
 }

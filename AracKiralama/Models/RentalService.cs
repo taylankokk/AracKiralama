@@ -26,7 +26,7 @@ namespace AracKiralama.Models
             var kiralama = new Kiralama(arac, musteri, baslangic, bitis);
             _kiralamalar.Add(kiralama);
             arac.Durum = AracDurumu.Kirada;
-            mesaj = $"Araç başarıyla kiralandı. Toplam ücret: {kiralama.KiralamaUcretiHesapla():₺}";
+            mesaj = $"Araç başarıyla kiralandı. Toplam ücret: {kiralama.KiralamaUcretiHesapla()}"+" TL";
             return true;
         }
 
@@ -41,7 +41,7 @@ namespace AracKiralama.Models
             }
 
             arac.Durum = AracDurumu.Musait;
-            mesaj = $"Araç iade edildi. Ödenmesi gereken toplam tutar: {kiralama.KiralamaUcretiHesapla():₺}";
+            mesaj = $"Araç iade edildi. Ödenmesi gereken toplam tutar: {kiralama.KiralamaUcretiHesapla()}"+" TL";
             return true;
         }
     }

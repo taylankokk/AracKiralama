@@ -12,3 +12,4 @@ C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\refint\A
 C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.pdb
 C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.genruntimeconfig.cache
 C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\ref\AracKiralama.dll
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.sourcelink.json
