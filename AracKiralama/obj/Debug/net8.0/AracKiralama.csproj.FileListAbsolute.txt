@@ -1,0 +1,14 @@
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\bin\Debug\net8.0\AracKiralama.exe
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\bin\Debug\net8.0\AracKiralama.deps.json
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\bin\Debug\net8.0\AracKiralama.runtimeconfig.json
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\bin\Debug\net8.0\AracKiralama.dll
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\bin\Debug\net8.0\AracKiralama.pdb
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.AssemblyInfoInputs.cache
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.AssemblyInfo.cs
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.csproj.CoreCompileInputs.cache
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.dll
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\refint\AracKiralama.dll
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.pdb
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\AracKiralama.genruntimeconfig.cache
+C:\Users\Taylan\source\repos\AracKiralama\AracKiralama\obj\Debug\net8.0\ref\AracKiralama.dll
