@@ -50,11 +50,12 @@ Bonus Özellikler
 
 ## 🖥️ Ekran Görüntüleri
 
-`screenshots/` klasöründe bulunur:
+`AracKiralama SS/` klasöründe bulunur:
 
-- `listeleme.png` – Araç listesinin görüntüsü  
-- `kiralama.png` – Kiralama işlemi ekranı  
-- `iade.png` – İade işlemi sonrası durum  
+- `AracListesi.png` – Araç listesinin görüntüsü    
+- 'Menü Görünümü.png'‎ - Menü Görüntüsü  
+- 'Aracİade Listesi.png' - İade İşlemi Görüntüsü
+- 'Program .cs Görüntüsü.png‎' Program.cs Görüntüsü
 
 ---
 
